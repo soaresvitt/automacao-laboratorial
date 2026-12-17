@@ -1,0 +1,9 @@
+# Dashboard gerado (basta rodar python main.py para gerar de novo)
+saida/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/

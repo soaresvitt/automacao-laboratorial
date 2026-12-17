@@ -1,0 +1,16 @@
+insumo,unidade,estoque_atual,estoque_minimo,consumo_mensal,custo_unitario,fornecedor
+Tubo de coleta EDTA,un,850,1000,2400,0.45,Fornecedor 1
+Tubo de coleta com gel,un,1500,1000,2200,0.62,Fornecedor 1
+Agulha de coleta 21G,un,400,500,1800,0.28,Fornecedor 2
+Luva de procedimento,cx,45,30,60,28.00,Fornecedor 2
+Ponteira 1000 uL,un,3200,2000,5000,0.12,Fornecedor 1
+Ponteira 200 uL,un,2800,2000,4800,0.09,Fornecedor 1
+Reagente bioquimico,kit,12,10,18,320.00,Fornecedor 3
+Placa de Petri,un,900,600,1500,1.10,Fornecedor 2
+Meio de cultura,fr,25,20,40,85.00,Fornecedor 3
+Lamina de microscopia,un,1800,1500,2600,0.35,Fornecedor 2
+Laminula,un,2200,1500,3000,0.18,Fornecedor 2
+Alcool 70%,L,60,40,90,12.00,Fornecedor 1
+Frasco de coleta de urina,un,700,800,1600,0.55,Fornecedor 3
+Swab esteril,un,1100,800,1900,0.40,Fornecedor 2
+Papel filtro,pct,18,15,30,22.00,Fornecedor 1
